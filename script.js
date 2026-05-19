@@ -422,6 +422,9 @@ function initNav() {
   toggle.addEventListener("click", () => {
     toggle.classList.toggle("active");
     links.classList.toggle("open");
+    const isOpen = links.classList.contains("open");
+    toggle.setAttribute("aria-label", isOpen ? "Menyuni yopish" : "Menyuni ochish");
+    toggle.setAttribute("aria-expanded", String(isOpen));
   });
   links.querySelectorAll("a").forEach((a) => {
     a.addEventListener("click", () => {
