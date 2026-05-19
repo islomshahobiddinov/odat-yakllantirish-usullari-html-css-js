@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Odat Shakllantirish — Samarali Usullar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="bosh">
+    <nav class="nav container">
+      <a href="#bosh" class="logo">Odat<span>Lab</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menyuni ochish">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#usullar">Usullar</a></li>
+        <li><a href="#qadamlar">Qadamlar</a></li>
+        <li><a href="#kalkulyator">Kuzatuvchi</a></li>
+        <li><a href="#maslahatlar">Maslahatlar</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero container">
+      <article class="hero-content">
+        <p class="hero-tag">Ilmiy asoslangan yondashuv</p>
+        <h1>Odatni <em>samarali</em> shakllantirish usullari</h1>
+        <p class="hero-desc">
+          Kichik qadamlar, aniq reja va muhitni sozlash orqali yangi odatlarni
+          barqaror qiling. Quyidagi usullar dunyo bo'ylab millionlab odamlar
+          tomonidan sinab ko'rilgan.
+        </p>
+        <p class="hero-actions">
+          <a href="#usullar" class="btn btn-primary">Usullarni o'rganish</a>
+          <a href="#kalkulyator" class="btn btn-outline">Odat kuzatuvchisi</a>
+        </p>
+        <ul class="hero-stats">
+          <li class="stat">
+            <strong>66</strong>
+            <span>kun — odat mustahkamlanishi</span>
+          </li>
+          <li class="stat">
+            <strong>2 daqiqa</strong>
+            <span>qoidasi — boshlash oson</span>
+          </li>
+          <li class="stat">
+            <strong>4</strong>
+            <span>qism — odat halqasi</span>
+          </li>
+        </ul>
+      </article>
+      <aside class="hero-visual">
+        <figure class="habit-loop">
+          <figcaption class="loop-center">Odat halqasi</figcaption>
+          <span class="loop-item" data-step="1">Ishora</span>
+          <span class="loop-item" data-step="2">Intilish</span>
+          <span class="loop-item" data-step="3">Harakat</span>
+          <span class="loop-item" data-step="4">Mukofot</span>
+        </figure>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <section class="section methods" id="usullar">
+      <div class="container">
+        <header class="section-header">
+          <h2>Asosiy usullar</h2>
+          <p>Har bir usul alohida kartada — batafsil o'qing va amalda qo'llang.</p>
+        </header>
+        <section class="cards-grid" id="methodsGrid"></section>
+      </div>
+    </section>
+
+    <section class="section steps" id="qadamlar">
+      <div class="container">
+        <header class="section-header">
+          <h2>7 kunlik boshlang'ich reja</h2>
+          <p>Bir haftada odatni boshlash uchun oddiy yo'l xaritasi.</p>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <section class="section tracker" id="kalkulyator">
+      <div class="container">
+        <header class="section-header">
+          <h2>Odat kuzatuvchisi</h2>
+          <p>Yangi odat nomini kiriting va har kuni belgilang — ketma-ketlikni kuzating.</p>
+        </header>
+        <article class="tracker-card">
+          <form class="tracker-form" id="habitForm">
+            <input
+              type="text"
+              id="habitInput"
+              placeholder="Masalan: Har kuni 20 daqiqa kitob o'qish"
+              maxlength="80"
+              required
+            >
+            <button type="submit" class="btn btn-primary">Qo'shish</button>
+          </form>
+          <section class="tracker-progress">
+            <figure class="progress-ring-wrap">
+              <svg class="progress-ring" viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="progress-bg" cx="60" cy="60" r="52"/>
+                <circle class="progress-fill" id="progressCircle" cx="60" cy="60" r="52"/>
+              </svg>
+              <figcaption class="progress-text">
+                <span id="streakCount">0</span>
+                <small>ketma-ket kun</small>
+              </figcaption>
+            </figure>
+            <p class="tracker-hint" id="trackerHint">Bugun odatni bajardingizmi?</p>
+          </section>
+          <ul class="habit-list" id="habitList"></ul>
+          <section class="week-grid" id="weekGrid" aria-label="Haftalik belgilar"></section>
+        </article>
+      </div>
+    </section>
+
+    <section class="section tips" id="maslahatlar">
+      <div class="container">
+        <header class="section-header">
+          <h2>Tez maslahatlar</h2>
+          <p>Filtrlash orqali sizga kerakli maslahatlarni toping.</p>
+        </header>
+        <nav class="filter-tabs" id="filterTabs">
+          <button class="filter-btn active" data-filter="all">Hammasi</button>
+          <button class="filter-btn" data-filter="boshlash">Boshlash</button>
+          <button class="filter-btn" data-filter="davom">Davom ettirish</button>
+          <button class="filter-btn" data-filter="muhit">Muhit</button>
+        </nav>
+        <section class="tips-grid" id="tipsGrid"></section>
+      </div>
+    </section>
+
+    <section class="section quiz">
+      <div class="container">
+        <header class="section-header">
+          <h2>Qaysi usul sizga mos?</h2>
+          <p>3 ta savolga javob bering — tavsiya oling.</p>
+        </header>
+        <article class="quiz-card" id="quizCard">
+          <section class="quiz-body" id="quizBody"></section>
+          <section class="quiz-result hidden" id="quizResult">
+            <h3 id="quizResultTitle"></h3>
+            <p id="quizResultText"></p>
+            <button class="btn btn-outline" id="quizRetry">Qayta boshlash</button>
+          </section>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 OdatLab — Odat shakllantirish bo'yicha o'quv loyihasi</p>
+      <p class="footer-note">HTML, CSS va JavaScript bilan yaratilgan</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Yuqoriga">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
